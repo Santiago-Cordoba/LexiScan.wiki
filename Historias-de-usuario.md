@@ -1,4 +1,3 @@
-# Historias de Usuario - Proyecto Lexiscan
 
 ## 1. Escaneo de contratos
 **Como** usuario  
