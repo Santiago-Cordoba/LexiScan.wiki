@@ -66,3 +66,55 @@
 - El sistema debe mostrar una lista con fecha, nombre del archivo y estado del análisis.  
 - El usuario debe poder eliminar contratos del historial cuando lo desee.  
 - Los datos sensibles deben mantenerse protegidos incluso en el historial.  
+
+---
+
+## 7. Autenticación y registro de usuarios
+
+**Como** usuario
+**quiero** registrarme e iniciar sesión en la aplicación
+**para** acceder a mis contratos de forma segura.
+
+### Criterios de aceptación
+- El sistema debe permitir registro con correo y contraseña.
+- Debe existir opción de autenticación biométrica (huella, FaceID).
+- Las contraseñas deben estar cifradas.
+
+---
+
+### 8. Asistente de dudas legales
+
+**Como** usuario
+**quiero** poder hacer preguntas adicionales sobre mi contrato al asistente IA
+**para** aclarar puntos que no entienda del resumen.
+
+### Criterios de aceptación
+- El sistema debe aceptar preguntas en lenguaje natural.
+- La IA debe responder basándose en el contrato cargado.
+- Debe mostrar advertencia de que no reemplaza asesoría legal profesional.
+
+---
+
+### 9. Eliminación segura de contratos
+
+**Como** usuario
+**quiero** poder eliminar definitivamente un contrato de la aplicación
+**para** asegurarme de que mis datos no queden almacenados.
+
+### Criterios de aceptación
+- Al eliminar, el contrato debe borrarse tanto localmente como del servidor.
+- El sistema debe mostrar confirmación de borrado irreversible.
+- Debe quedar registro de la acción en el historial de usuario.
+
+---
+
+### 10. Recomendaciones legales básicas
+
+**Como** usuario
+**quiero** recibir recomendaciones generales sobre cláusulas riesgosas en mi contrato
+**para** tomar mejores decisiones antes de firmar.
+
+### Criterios de aceptación
+- El sistema debe marcar cláusulas con posibles riesgos (ejemplo: penalidades excesivas).
+- El usuario debe recibir un aviso en lenguaje sencillo.
+- El sistema debe incluir un descargo de responsabilidad aclarando que no sustituye asesoría legal profesional.
