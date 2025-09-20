@@ -69,7 +69,7 @@
 
 ---
 
-### 7. Autenticación y registro de usuarios
+## 7. Autenticación y registro de usuarios
 
 **Como** usuario
 **quiero** registrarme e iniciar sesión en la aplicación
@@ -82,7 +82,7 @@
 
 ---
 
-### 8. Asistente de dudas legales
+## 8. Asistente de dudas legales
 
 **Como** usuario
 **quiero** poder hacer preguntas adicionales sobre mi contrato al asistente IA
@@ -95,7 +95,7 @@
 
 ---
 
-### 9. Eliminación segura de contratos
+## 9. Eliminación segura de contratos
 
 **Como** usuario
 **quiero** poder eliminar definitivamente un contrato de la aplicación
@@ -108,7 +108,7 @@
 
 ---
 
-### 10. Recomendaciones legales básicas
+## 10. Recomendaciones legales básicas
 
 **Como** usuario
 **quiero** recibir recomendaciones generales sobre cláusulas riesgosas en mi contrato
