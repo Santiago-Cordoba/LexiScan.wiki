@@ -69,7 +69,7 @@
 
 ---
 
-## 7. Autenticación y registro de usuarios
+### 7. Autenticación y registro de usuarios
 
 **Como** usuario
 **quiero** registrarme e iniciar sesión en la aplicación
